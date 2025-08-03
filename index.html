@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h1>🎵 PlayNow</h1>
+            <nav>
+                <ul>
+                    <li class="active">Home</li>
+                    <li>Browse</li>
+                    <li>Your Library</li>
+                    <li>Liked Songs</li>
+                    <li>Settings</li>
+                </ul>
+            </nav>
+        </aside>
+
+
+        <main class="main">
+            <header>
+                <input type="text"placeholder="Search for songs, artists, albums...">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2QFkzW6jIMP6ptmiB13xNC?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </header>
+
+            <section class="content">
+                <h2>playlist</h2>
+                <div class="albums">
+                    <div class="album"data-src="music\Asal Mein Asal Mein Single 320 Kbps.mp3">
+                    <img src="https://cdn-images.dzcdn.net/images/cover/b07205068bf87c4ba833f1c36dd9441d/1900x1900-000000-80-0-0.jpg" alt="Album Cover" height="200" width="200">
+                    <p>Asal Mein</p>     
+                    </div>
+                    <div class="album" data-src="music\Darshan Raval Love Mashup - PaagalWorld.Com.Se.mp3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVh5d_EkSH_ic2qIw1mVwUVQZ1IXGz9-bg5g&st=0" alt="Album Cover" height="200" width="200">
+                        <p>Tu Dua Hai</p>
+                    </div>
+                    <div class="album"data-src="music\Morni_Darshan_Raval.mp3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHAJvrDCP8QWPz1qcZ2JyHZBB9gH5RhQu6lQ&st=0" alt="Album Cover" height="200" width="200">
+                        <p>PiyaRe</p>
+                    </div>
+                    <div class="album"data-src="music\Ek Tarfa Darshan Raval 320 Kbps.mp3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELeEXnSJB54fR85kl6cxsmXIhZjyAYhT9x31_urCfiTMjXk4xBhONlzyBKGi0c7UGWlA&usqp=CAU" alt="Album Cover" height="200" width="200">
+                        <p>Ek Tarfa</p>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <footer class="now-playing">
+            <div class="track-info">
+                <img id="track-art" src="https://cdn-images.dzcdn.net/images/cover/b07205068bf87c4ba833f1c36dd9441d/1900x1900-000000-80-0-0.jpg" alt="Track Art" height="200" width="200">
+                <div>
+                 <p id="track-title">Asal Mein</p>
+                 <small id="track-artist">Darshan Raval</small>   
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="shuffle">🔀</button>
+                <button id="prev">⏮️</button>
+                <button id="play">▶️</button>
+                <button id="next">⏭️</button>
+                <button id="repeat">🔁</button>
+            </div>
+
+            <div class="progress">
+                <input type="range" id="seek" value="0" min="0" max="100">
+
+            </div>
+            <div class="volume">
+                🔈<input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+
+            </div>
+        </footer>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

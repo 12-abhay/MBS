@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial,scans-seif;
+    background-color: #121212;
+    color:#fff;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 1fr 90px;
+    height: 100vh;
+}
+
+.sidebar {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 15px 0;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+    color:#fff;
+}
+
+.main {
+    background: #181818;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    padding: 10px 20px;
+}
+
+header input {
+    width: 100%;
+    padding: 8px;
+    border-radius:20px;
+    border: none;
+}
+
+.content {
+    padding: 20px;
+    overflow-y:auto;
+}
+
+.albums {
+    display: grid;
+    grid-template-columns:repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.album {
+    background: #282828;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.album img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.now-playing {
+    grid-column: 1 / span 2;
+    background: #282828;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.track-info img {
+    width: 50px;
+    height: 50px;
+    border-radius:5px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.progress input,
+.volume input {
+    width: 100px;
+}
